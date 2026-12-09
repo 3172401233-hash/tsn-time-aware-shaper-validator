@@ -1,0 +1,16 @@
+{
+  "name": "tsn-time-aware-shaper-validator",
+  "version": "1.0.0",
+  "description": "Deterministic validator for coordinated TSN Qbv cycle switching, deadline and utilization probes",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "acceptance": "node scripts/acceptance.mjs",
+    "demo": "node examples/demo.mjs"
+  },
+  "license": "MIT"
+}
